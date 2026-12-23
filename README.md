@@ -20,3 +20,6 @@ npx expo start
 ```
 
 Отсканируйте QR-код через Expo Go (Android) или камерой (iPhone). Клавиша `w` в терминале открывает приложение в браузере.
+<img width="841" height="581" alt="Untitled-1" src="https://github.com/user-attachments/assets/62e5b2ed-9d2e-4fe9-8fb7-0f205ab78eaa" />
+<img width="890" height="236" alt="Untitled-2" src="https://github.com/user-attachments/assets/e0fac672-ec36-44e2-85a3-f4869f075f3e" />
+<img width="1920" height="1038" alt="Untitled-3" src="https://github.com/user-attachments/assets/813c165b-c3ed-4564-a953-2f82248612fc" />
